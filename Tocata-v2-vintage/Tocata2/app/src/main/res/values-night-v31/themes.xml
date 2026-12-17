@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Tocata" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@drawable/launch_bg</item>
+        <item name="android:windowSplashScreenBackground">@color/chassis</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_cassette</item>
+    </style>
+</resources>
